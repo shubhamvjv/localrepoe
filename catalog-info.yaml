@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: localapp
+  description: ddhh
+  annotations:
+    github.com/project-slug: shubhamvjv/localrepoe
+spec:
+  type: website
+  owner: group:default/guests
+  lifecycle: experimental
